@@ -1,26 +1,138 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a0a0a;
+  --foreground: #e5e5e5;
+  --accent: #f59e0b;
+  --accent-dim: #b45309;
+  --surface: #141414;
+  --surface-hover: #1c1c1c;
+  --border: #262626;
+  --muted: #737373;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+/* Markdown content styling for operational sections */
+.prose-operational h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--foreground);
+}
+
+.prose-operational h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+}
+
+.prose-operational h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--foreground);
+}
+
+.prose-operational p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+  color: #a3a3a3;
+}
+
+.prose-operational ul, .prose-operational ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.prose-operational li {
+  margin-bottom: 0.5rem;
+  line-height: 1.75;
+  color: #a3a3a3;
+}
+
+.prose-operational ul li {
+  list-style-type: disc;
+}
+
+.prose-operational ol li {
+  list-style-type: decimal;
+}
+
+.prose-operational strong {
+  color: var(--foreground);
+}
+
+.prose-operational blockquote {
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  color: #a3a3a3;
+  font-style: italic;
+}
+
+.prose-operational code {
+  background: var(--surface);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.prose-operational table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.prose-operational th, .prose-operational td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.prose-operational th {
+  background: var(--surface);
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.prose-operational td {
+  color: #a3a3a3;
+}
+
+.prose-operational hr {
+  border-color: var(--border);
+  margin: 2rem 0;
 }

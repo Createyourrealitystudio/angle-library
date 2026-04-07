@@ -1,0 +1,356 @@
+[
+  {
+    "number": 1,
+    "name": "CONTRARIAN",
+    "description": "Challenge, oppose, or invert what the audience currently believes to be true.",
+    "variants": [
+      "Mild Contrarian — gentle pushback on common advice",
+      "Strong Contrarian — direct opposition to a widely held belief",
+      "Industry Contrarian — challenging industry-specific sacred cows",
+      "Process Contrarian — opposite approach to standard methodology",
+      "Belief Contrarian — targeting a belief the audience holds about themselves",
+      "Identity Contrarian — challenging who the audience thinks they need to become",
+      "Timing Contrarian — arguing the opposite about when to do something",
+      "Source Contrarian — challenging where conventional wisdom comes from"
+    ]
+  },
+  {
+    "number": 2,
+    "name": "COUNTERINTUITIVE INSIGHT",
+    "description": "Present a truth that initially feels wrong but is demonstrably correct.",
+    "variants": [
+      "Data-Backed Counterintuitive — research or numbers that defy expectation",
+      "Experience-Backed Counterintuitive — personal results that contradict common wisdom",
+      "Logic-Inversion Counterintuitive — flipping the cause-effect relationship",
+      "Paradox Counterintuitive — two seemingly contradictory truths that coexist",
+      "Scale Counterintuitive — what works at one level breaks at another",
+      "Simplicity Counterintuitive — the complex problem with the embarrassingly simple solution",
+      "Effort-Inversion Counterintuitive — doing less produces more"
+    ]
+  },
+  {
+    "number": 3,
+    "name": "MISTAKE & WARNING",
+    "description": "Identify, name, and warn against specific errors the audience is making or is about to make.",
+    "variants": [
+      "Personal Mistake — creator's own costly error",
+      "Client Mistake — pattern seen across clients",
+      "Industry Mistake — systemic error in the field",
+      "Process Mistake — wrong sequence or methodology",
+      "Belief Mistake — wrong mental model",
+      "Hidden Mistake — error they don't know they're making",
+      "Expensive Mistake — high financial or opportunity cost error",
+      "Silent Mistake — no immediate symptoms, delayed consequences",
+      "Beginner Mistake — early-stage specific error",
+      "Advanced Practitioner Mistake — error that only experienced people make"
+    ]
+  },
+  {
+    "number": 4,
+    "name": "STORY",
+    "description": "Use narrative structure, character, and scene to carry a lesson or insight.",
+    "variants": [
+      "Personal Origin Story — how the creator got here",
+      "Client Transformation Story — someone else's journey",
+      "Failure Story — a specific moment of defeat",
+      "Pivot Story — the moment of directional change",
+      "Observation Story — noticing something others missed",
+      "Micro-Story — single scene, single moment",
+      "Character Study — portrait of a person who embodies a lesson",
+      "Before & After Story — contrasting two states",
+      "Decision Story — one choice that changed everything",
+      "Realization Story — the moment something clicked",
+      "Mentor Story — lesson learned from someone else",
+      "Anti-Story — the story of what didn't happen"
+    ]
+  },
+  {
+    "number": 5,
+    "name": "FRAMEWORK & SYSTEM",
+    "description": "Package knowledge into a repeatable, named structure the audience can adopt.",
+    "variants": [
+      "Step-by-Step Framework — sequential numbered process",
+      "Named System — proprietary branded methodology",
+      "Decision Matrix — criteria-based selection tool",
+      "Tier Framework — levels or stages of progression",
+      "Checklist Framework — pass/fail audit tool",
+      "Formula Framework — fill-in-the-blank equation",
+      "Quadrant Framework — two-axis categorization",
+      "Stack Framework — layered components that build on each other"
+    ]
+  },
+  {
+    "number": 6,
+    "name": "BEHIND THE SCENES",
+    "description": "Pull back the curtain on process, decision-making, or reality that the audience normally cannot see.",
+    "variants": [
+      "Process Reveal — showing how something is actually made",
+      "Decision Reveal — explaining the reasoning behind a specific choice",
+      "Numbers Reveal — sharing real financial or performance data",
+      "Tool Reveal — exposing the actual tools, tech, or resources used",
+      "Day-in-the-Life Reveal — unfiltered look at routine and rhythm",
+      "Draft Reveal — showing the messy version before the polished output",
+      "Meeting Reveal — what actually gets said in rooms the audience isn't in",
+      "Failure Reveal — the behind-the-scenes of something that went wrong"
+    ]
+  },
+  {
+    "number": 7,
+    "name": "IDENTITY & TRIBE",
+    "description": "Speak directly to who the audience is or wants to become, creating belonging.",
+    "variants": [
+      "\"You Are\" Identity — affirming what the audience already is",
+      "\"You Are Not\" Identity — separating the audience from an outgroup",
+      "Tribe Signal — language and behaviors that mark insiders",
+      "Aspirational Identity — painting the person they are becoming",
+      "Reclaimed Identity — reframing a label the audience has been given",
+      "Anti-Identity — defining the group by what they reject",
+      "Stage Identity — naming where someone is on their journey"
+    ]
+  },
+  {
+    "number": 8,
+    "name": "MYTH-BUSTING",
+    "description": "Name a widely accepted falsehood and dismantle it with evidence.",
+    "variants": [
+      "Popular Myth — a belief held by the general public",
+      "Expert Myth — a belief held even by professionals in the field",
+      "Self-Myth — a lie the audience tells themselves",
+      "Origin Myth — a false story about how something started",
+      "Correlation Myth — mistaking correlation for causation",
+      "Success Myth — a false narrative about what causes outcomes",
+      "Tool Myth — a false belief about what tools or resources are required",
+      "Timeline Myth — a false expectation about how long something takes"
+    ]
+  },
+  {
+    "number": 9,
+    "name": "REFRAME",
+    "description": "Take something the audience already knows and shift its meaning by changing the frame.",
+    "variants": [
+      "Perspective Reframe — same situation, different observer",
+      "Timeframe Reframe — same event, different time horizon",
+      "Scale Reframe — same problem, different magnitude",
+      "Context Reframe — same behavior, different environment",
+      "Language Reframe — same concept, different label changes everything",
+      "Value Reframe — same cost, different way of measuring worth",
+      "Role Reframe — same task, different identity attached to it"
+    ]
+  },
+  {
+    "number": 10,
+    "name": "DATA & RESEARCH",
+    "description": "Lead with specific numbers, studies, or statistics as the primary authority.",
+    "variants": [
+      "Single-Stat Lead — one striking number carries the entire hook",
+      "Study Spotlight — deep dive into one piece of research",
+      "Data Comparison — placing two data points side by side",
+      "Trend Data — numbers that show directional movement over time",
+      "Personal Data — the creator's own tracked metrics",
+      "Survey Data — original or curated polling results",
+      "Counter-Data — a number that contradicts the prevailing narrative"
+    ]
+  },
+  {
+    "number": 11,
+    "name": "ASPIRATION",
+    "description": "Paint a vivid picture of a desired future state that the audience wants to reach.",
+    "variants": [
+      "Lifestyle Aspiration — the daily reality of the achieved goal",
+      "Status Aspiration — the respect, recognition, or position gained",
+      "Freedom Aspiration — the constraints removed",
+      "Mastery Aspiration — the skill level attained",
+      "Wealth Aspiration — the financial reality unlocked",
+      "Relationship Aspiration — the quality of people and connections attracted",
+      "Legacy Aspiration — the lasting impact created",
+      "Simplicity Aspiration — the complexity eliminated"
+    ]
+  },
+  {
+    "number": 12,
+    "name": "RELATABILITY",
+    "description": "Mirror the audience's current experience so precisely they feel seen and understood.",
+    "variants": [
+      "Internal Monologue — voicing the thoughts they have but never say",
+      "Shared Struggle — naming a difficulty everyone experiences but nobody talks about",
+      "\"Just Me?\" Moment — surfacing a hyper-specific experience",
+      "Stage-of-Life Relatability — speaking to a specific phase everyone passes through",
+      "Emotional State Relatability — capturing a feeling with precision",
+      "Daily Friction Relatability — the small recurring annoyance",
+      "Guilty Pleasure Relatability — the thing everyone does but nobody admits"
+    ]
+  },
+  {
+    "number": 13,
+    "name": "OBJECTION HANDLING",
+    "description": "Surface and resolve the specific resistance preventing the audience from acting.",
+    "variants": [
+      "Price Objection — addressing cost concerns head-on",
+      "Time Objection — addressing \"I don't have time\"",
+      "Readiness Objection — addressing \"I'm not ready yet\"",
+      "Credibility Objection — addressing \"Why should I listen to you?\"",
+      "Complexity Objection — addressing \"This seems too hard\"",
+      "Uniqueness Objection — addressing \"My situation is different\"",
+      "Fear Objection — addressing the unspoken fear behind inaction",
+      "Past Failure Objection — addressing \"I've tried this before\""
+    ]
+  },
+  {
+    "number": 14,
+    "name": "SOCIAL PROOF",
+    "description": "Use evidence of others' actions, results, or endorsements to build trust.",
+    "variants": [
+      "Testimonial Spotlight — one person's detailed result",
+      "Volume Proof — sheer number of people who have done the thing",
+      "Peer Proof — someone just like the viewer who succeeded",
+      "Authority Proof — endorsement from a respected figure",
+      "Unexpected Proof — results from someone you wouldn't expect",
+      "Speed Proof — how fast results happened",
+      "Durability Proof — results that lasted over time",
+      "Aggregate Proof — compiled data across many cases"
+    ]
+  },
+  {
+    "number": 15,
+    "name": "CURIOSITY & OPEN LOOP",
+    "description": "Create an information gap the audience feels compelled to close.",
+    "variants": [
+      "Withhold-the-Answer Curiosity — promising a reveal that comes later",
+      "Specificity Curiosity — an oddly specific detail that demands explanation",
+      "Pattern-Break Curiosity — something that doesn't fit and needs resolution",
+      "Cliffhanger Curiosity — stopping at the moment of highest tension",
+      "List Curiosity — a numbered list where one item is hidden or surprising",
+      "\"How Is That Possible?\" Curiosity — a stated result that seems impossible",
+      "Forbidden Knowledge Curiosity — information that feels like it shouldn't be shared"
+    ]
+  },
+  {
+    "number": 16,
+    "name": "AUTHORITY & EXPERTISE",
+    "description": "Demonstrate depth of knowledge, experience, or access that the audience does not have.",
+    "variants": [
+      "Credentialed Authority — leveraging formal qualifications or access",
+      "Experiential Authority — depth from years of doing the thing",
+      "Contrarian Authority — going against experts and being proven right",
+      "Pattern-Recognition Authority — seeing what others miss because of volume of experience",
+      "Predictive Authority — having called something before it happened",
+      "Access Authority — being in rooms or conversations the audience is not",
+      "Teaching Authority — the ability to explain complex things simply"
+    ]
+  },
+  {
+    "number": 17,
+    "name": "HUMOR & PATTERN INTERRUPT",
+    "description": "Use comedy, absurdity, or surprise to break the scroll and lower defenses.",
+    "variants": [
+      "Exaggeration Humor — blowing a relatable truth to absurd proportions",
+      "Deadpan Humor — delivering something unexpected with zero emotion",
+      "Self-Deprecating Humor — using your own failures as comedy",
+      "Observational Humor — pointing out absurdities in everyday situations",
+      "Meme-Format Humor — riding an existing meme structure with new content",
+      "Bait-and-Switch Humor — setting up one expectation, delivering another",
+      "Dark Humor — finding comedy in uncomfortable truths",
+      "Character Humor — adopting a persona for comedic effect"
+    ]
+  },
+  {
+    "number": 18,
+    "name": "TREND & CULTURAL MOMENT",
+    "description": "Attach content to something already capturing collective attention.",
+    "variants": [
+      "Breaking-News Trend — reacting to something that just happened",
+      "Platform-Trend Trend — using a trending audio, format, or challenge",
+      "Seasonal Trend — tying content to a predictable calendar event",
+      "Cultural Shift Trend — commenting on a slow-moving societal change",
+      "Industry-News Trend — responding to news within your specific field",
+      "Nostalgia Trend — referencing a shared past experience with current relevance",
+      "Emerging-Tool Trend — covering a new technology or platform gaining momentum"
+    ]
+  },
+  {
+    "number": 19,
+    "name": "COMPARISON & CONTRAST",
+    "description": "Place two or more things side by side to make a point through difference.",
+    "variants": [
+      "Good vs. Great Comparison — showing the gap between acceptable and excellent",
+      "Then vs. Now Comparison — the same subject at two points in time",
+      "Amateur vs. Pro Comparison — how the same task looks at different skill levels",
+      "Expectation vs. Reality Comparison — what people think vs. what actually happens",
+      "Cheap vs. Expensive Comparison — revealing what price differences actually buy",
+      "Popular vs. Effective Comparison — what most people do vs. what actually works",
+      "Side-by-Side Comparison — two specific options evaluated on clear criteria"
+    ]
+  },
+  {
+    "number": 20,
+    "name": "CHALLENGE & PROVOCATION",
+    "description": "Directly dare, confront, or push the audience to act, respond, or prove something.",
+    "variants": [
+      "Direct Challenge — daring the audience to do a specific thing",
+      "Standards Challenge — questioning whether the audience is living up to their own stated values",
+      "Comfort-Zone Challenge — calling out where they are playing safe",
+      "Knowledge Challenge — testing what they think they know",
+      "Action Challenge — giving a specific task with a deadline",
+      "Accountability Challenge — asking them to publicly commit",
+      "Perspective Challenge — forcing them to consider an uncomfortable viewpoint"
+    ]
+  },
+  {
+    "number": 21,
+    "name": "HYBRID & COMBINATION",
+    "description": "Deliberately fuse two or more angle families into a single piece of content.",
+    "variants": [
+      "Contrarian + Story Hybrid — a personal narrative that defies conventional wisdom",
+      "Data + Myth-Busting Hybrid — using research to dismantle a specific myth",
+      "Framework + Behind the Scenes Hybrid — showing the system while revealing the mess behind it",
+      "Social Proof + Counterintuitive Hybrid — unexpected results that challenge assumptions",
+      "Humor + Authority Hybrid — using comedy to demonstrate deep expertise",
+      "Aspiration + Vulnerability Hybrid — painting a future while admitting present struggle",
+      "Relatability + Framework Hybrid — naming the shared struggle, then handing over the system"
+    ]
+  },
+  {
+    "number": 22,
+    "name": "CONFESSION & VULNERABILITY",
+    "description": "Share something risky, uncomfortable, or revealing to build deep trust.",
+    "variants": [
+      "Past Shame Confession — admitting something you used to hide",
+      "Current Struggle Confession — sharing a difficulty you're facing right now",
+      "Unpopular Opinion Confession — revealing a belief that may cost you followers",
+      "Financial Confession — sharing real numbers most people hide",
+      "Relationship Confession — admitting a difficult interpersonal truth",
+      "Imposter Confession — sharing the gap between perception and inner reality",
+      "Failure Confession — admitting a defeat without spinning it as a lesson",
+      "Hypocrisy Confession — admitting you don't always practice what you preach"
+    ]
+  },
+  {
+    "number": 23,
+    "name": "PERMISSION & REASSURANCE",
+    "description": "Give the audience explicit permission to feel, think, or act in a way they've been resisting.",
+    "variants": [
+      "Permission to Quit — telling them it's okay to stop doing something",
+      "Permission to Go Slow — reassuring them that their pace is acceptable",
+      "Permission to Be Messy — normalizing imperfection in process",
+      "Permission to Want More — validating ambition they may feel guilty about",
+      "Permission to Not Know — normalizing confusion and uncertainty",
+      "Permission to Change — reassuring them that pivoting is not failure",
+      "Permission to Rest — validating the need to pause without guilt",
+      "Permission to Say No — affirming boundaries as strength"
+    ]
+  },
+  {
+    "number": 24,
+    "name": "PREDICTION & FUTURE-CASTING",
+    "description": "Project forward in time to claim what will happen, what is coming, or what will matter.",
+    "variants": [
+      "Industry Prediction — what will change in the field within a defined timeframe",
+      "Trend Prediction — what is about to become mainstream",
+      "Skill Prediction — what abilities will be most valuable soon",
+      "Disruption Prediction — what current norm is about to be destroyed",
+      "\"In 5 Years\" Prediction — painting a specific future snapshot",
+      "Contrarian Prediction — a forecast that goes against consensus expectation",
+      "Early-Signal Prediction — identifying a small current pattern that will become dominant"
+    ]
+  }
+]
